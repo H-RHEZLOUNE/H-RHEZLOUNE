@@ -58,9 +58,31 @@ Le code de ces projets est privé. Je les présente volontiers [par email](mailt
 
 <p align="center">
 <picture>
-<source media="(max-width: 900px)" srcset="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/stages-mobile.svg">
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/stages-dark.svg">
-<img alt="Mes stages. Août 2026 : application desktop de gestion des stocks, Hôpital Régional Al Ghassani, Fès, avec C# / .NET 9, Avalonia UI, Entity Framework Core et MySQL. Juillet 2026 : application web de gestion des séminaires, Faculté de Chariaa, Fès, avec PHP 8.2 / Laravel 12, MySQL, Tailwind CSS et Alpine.js." src="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/stages-light.svg">
+<source media="(max-width: 900px)" srcset="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/stage-stock-haut-mobile.svg">
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/stage-stock-haut-dark.svg">
+<img align="top" alt="Août 2026 : application desktop de gestion des stocks, Hôpital Régional Al Ghassani, Fès, avec C# / .NET 9, Avalonia UI, Entity Framework Core et MySQL." src="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/stage-stock-haut-light.svg">
+</picture>
+<picture>
+<source media="(prefers-reduced-motion: reduce) and (max-width: 900px)" srcset="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/demo-stock-mobile.jpg 2x">
+<source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/demo-stock.jpg 1.5x">
+<source media="(max-width: 900px)" type="image/avif" srcset="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/demo-stock-mobile.avif 2x">
+<source media="(max-width: 900px)" srcset="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/demo-stock-mobile.webp 2x">
+<source type="image/avif" srcset="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/demo-stock.avif 1.5x">
+<source type="image/webp" srcset="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/demo-stock.webp 1.5x">
+<img align="top" alt="Démonstration animée de l'application : le tableau de bord, l'armoire de stock en 3D qui tourne à la souris, les entrées et sorties par mois, l'ajout de numéros de série et la recherche par code-barres." src="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/demo-stock.jpg">
+</picture>
+<picture>
+<source media="(max-width: 900px)" srcset="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/stage-stock-bas-mobile.svg">
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/stage-stock-bas-dark.svg">
+<img align="top" alt="L&apos;application suit le matériel informatique de l&apos;hôpital, de sa réception jusqu&apos;au service qui l&apos;utilise. La démo montre des données d&apos;exemple. Fonctions : armoire de stock en 3D, alertes de réapprovisionnement, codes-barres et numéros de série, affectation à chaque service, droits selon le rôle, historique exportable en PDF." src="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/stage-stock-bas-light.svg">
+</picture>
+</p>
+
+<p align="center">
+<picture>
+<source media="(max-width: 900px)" srcset="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/stage-seminaires-mobile.svg">
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/stage-seminaires-dark.svg">
+<img alt="Juillet 2026 : application web de gestion des séminaires, Faculté de Chariaa, Fès, avec PHP 8.2 / Laravel 12, MySQL, Tailwind CSS et Alpine.js." src="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/stage-seminaires-light.svg">
 </picture>
 </p>
 
