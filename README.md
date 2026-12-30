@@ -2,7 +2,7 @@
 
 ### Développeur logiciel & IA · Étudiant en Master 1 IS2IA
 
-Je conçois des applications web et desktop complètes, de la base de données à l'interface, et j'y intègre l'intelligence artificielle là où elle apporte une vraie valeur. Je travaille principalement avec **C# / .NET**, **Python / FastAPI**, **PHP / Laravel** et **React**.
+Je conçois des applications web et desktop complètes, de la base de données à l'interface, et j'y intègre l'intelligence artificielle là où elle apporte une vraie valeur. Je travaille principalement avec **Java / Jakarta EE**, **C# / .NET**, **Python / FastAPI**, **PHP / Laravel** et **React**.
 
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hamzarhezloune@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/hamza-rhezloune)
@@ -71,8 +71,8 @@ Agent IA réalisé pendant le **Hackathon Agentic AI** (septembre 2026).
 
 **Langages**
 
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -87,12 +87,12 @@ Agent IA réalisé pendant le **Hackathon Agentic AI** (septembre 2026).
 
 **Backend**
 
+![Jakarta EE](https://img.shields.io/badge/Jakarta_EE-1B4F72?style=flat-square)
 ![.NET](https://img.shields.io/badge/.NET_9-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![Jakarta EE](https://img.shields.io/badge/Jakarta_EE-1B4F72?style=flat-square)
 
 **Données et BI**
 
