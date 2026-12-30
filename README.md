@@ -62,7 +62,7 @@ Le code de ces projets est privé. Je les présente volontiers [par email](mailt
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/stage-stock-haut-dark.svg">
 <img align="top" alt="Août 2026 : application desktop de gestion des stocks, Hôpital Régional Al Ghassani, Fès, avec C# / .NET 9, Avalonia UI, Entity Framework Core et MySQL." src="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/stage-stock-haut-light.svg">
 </picture>
-<picture>
+<a href="https://h-rhezloune.github.io/H-RHEZLOUNE/"><picture>
 <source media="(prefers-reduced-motion: reduce) and (max-width: 900px)" srcset="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/demo-stock-mobile.jpg 2x">
 <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/demo-stock.jpg 1.5x">
 <source media="(max-width: 900px)" type="image/avif" srcset="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/demo-stock-mobile.avif 2x">
@@ -70,12 +70,12 @@ Le code de ces projets est privé. Je les présente volontiers [par email](mailt
 <source type="image/avif" srcset="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/demo-stock.avif 1.5x">
 <source type="image/webp" srcset="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/demo-stock.webp 1.5x">
 <img align="top" alt="Démonstration animée de l'application : le tableau de bord, l'armoire de stock en 3D qui tourne à la souris, les entrées et sorties par mois, l'ajout de numéros de série et la recherche par code-barres." src="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/demo-stock.jpg">
-</picture>
-<picture>
-<source media="(max-width: 900px)" srcset="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/stage-stock-bas-mobile.svg">
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/stage-stock-bas-dark.svg">
-<img align="top" alt="L&apos;application suit le matériel informatique de l&apos;hôpital, de sa réception jusqu&apos;au service qui l&apos;utilise. La démo montre des données d&apos;exemple. Fonctions : armoire de stock en 3D, alertes de réapprovisionnement, codes-barres et numéros de série, affectation à chaque service, droits selon le rôle, historique exportable en PDF." src="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/stage-stock-bas-light.svg">
-</picture>
+</picture></a>
+<a href="https://h-rhezloune.github.io/H-RHEZLOUNE/"><picture>
+<source media="(max-width: 900px)" srcset="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/stage-stock-video-mobile.svg">
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/stage-stock-video-dark.svg">
+<img align="top" alt="Voir la vidéo complète (1 min 29, sans son). L&apos;application suit le matériel informatique de l&apos;hôpital, de sa réception jusqu&apos;au service qui l&apos;utilise. La démo montre des données d&apos;exemple. Fonctions : armoire de stock en 3D, alertes de réapprovisionnement, codes-barres et numéros de série, affectation à chaque service, droits selon le rôle, historique exportable en PDF." src="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/stage-stock-video-light.svg">
+</picture></a>
 </p>
 
 <p align="center">
