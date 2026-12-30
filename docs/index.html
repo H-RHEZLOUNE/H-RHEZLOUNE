@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gestion de stock informatique, la démonstration</title>
+<meta name="description" content="Vidéo de l'application desktop de gestion de stock développée par Hamza Rhezloune pendant son stage à l'Hôpital Régional Al Ghassani, à Fès.">
+<style>
+@font-face{font-family:"Red Hat Display";font-weight:800;src:url(polices/red-hat-display-latin-800-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Red Hat Text";font-weight:500;src:url(polices/red-hat-text-latin-500-normal.woff2) format("woff2");font-display:swap}
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;padding:clamp(20px,4vw,48px) clamp(16px,4vw,40px) 64px;background:#0A1838 linear-gradient(135deg,#0A1838,#0D2458) fixed;color:#C6D3EE;font:500 17px/1.6 "Red Hat Text",system-ui,sans-serif}
+main,nav{max-width:1080px;margin:0 auto}
+a{color:#A9C8FF;text-underline-offset:4px}
+a:focus-visible,video:focus-visible{outline:3px solid #FFB938;outline-offset:4px;border-radius:6px}
+h1{margin:32px 0 6px;color:#fff;font:800 clamp(28px,4.6vw,46px)/1.12 "Red Hat Display",system-ui,sans-serif;letter-spacing:-.01em;text-wrap:balance}
+.lieu{margin:0 0 24px;color:#FFB938}
+video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#0B2A30;border-radius:16px;box-shadow:0 0 0 1px #24427F,0 24px 60px #050C1F99}
+.texte{max-width:68ch;margin:28px 0 0}
+</style>
+</head>
+<body>
+<nav><a href="https://github.com/H-RHEZLOUNE">Retour au profil GitHub</a></nav>
+<main>
+<h1>Gestion de&nbsp;stock informatique</h1>
+<p class="lieu">Stage à l'Hôpital Régional Al Ghassani, Fès, août 2026</p>
+<video controls playsinline preload="metadata" poster="videos/gestion-de-stock.jpg" width="1920" height="1080" aria-label="Démonstration de l'application de gestion de stock, sans son">
+<source src="videos/gestion-de-stock.mp4" type="video/mp4">
+<a href="videos/gestion-de-stock.mp4">Télécharger la vidéo</a>
+</video>
+<p class="texte">L'application suit le matériel informatique de l'hôpital, de sa réception jusqu'au service qui l'utilise. Elle est développée avec C# / .NET 9, Avalonia UI, Entity Framework Core et MySQL. La vidéo est sans son et montre des données d'exemple.</p>
+</main>
+</body>
+</html>
