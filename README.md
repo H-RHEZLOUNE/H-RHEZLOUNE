@@ -1,23 +1,34 @@
-<p><img src="assets/banniere.svg" alt="Hamza Rhezloune, développeur logiciel et IA" width="100%"></p>
+<p align="center">
+<picture>
+<source media="(max-width: 900px)" srcset="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/hero-mobile.svg">
+<img alt="Hamza Rhezloune, développeur logiciel et IA. Des applications web et desktop complètes, de la base de données à l'interface." src="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/hero.svg">
+</picture>
+</p>
 
-**Je transforme des besoins métier en applications web et desktop, et j'y ajoute de l'IA quand elle est vraiment utile.**<br>
-Étudiant en Master 1 IS2IA à l'ESISA, Fès, avec une double formation en ingénierie logicielle et en sciences économiques.
+<p>
+<a href="https://www.linkedin.com/in/hamza-rhezloune"><img alt="LinkedIn" src="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/bouton-linkedin.svg"></a>&nbsp;
+<a href="mailto:hamzarhezloune@gmail.com"><img alt="Email : hamzarhezloune@gmail.com" src="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/bouton-email.svg"></a>
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/hamza-rhezloune) &nbsp;·&nbsp; [hamzarhezloune@gmail.com](mailto:hamzarhezloune@gmail.com) &nbsp;·&nbsp; Fès, Maroc
+Étudiant en **Master 1 IS2IA** à l'**ESISA de Fès**, je conçois des applications web et desktop complètes et j'y intègre l'intelligence artificielle là où elle apporte une vraie valeur. Je travaille principalement avec **Java / Jakarta EE**, **C# / .NET**, **Python / FastAPI**, **PHP / Laravel** et **React**.
+
+J'ai une licence en ingénierie logicielle, mention Très bien, et une licence en sciences économiques. Ce double parcours m'aide à comprendre les besoins métier autant que les contraintes techniques, notamment en gestion, en comptabilité et en analyse de données.
 
 <br>
 
-## Ce que je sais construire
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/titre-stack-dark.svg"><img alt="Ma stack technique" src="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/titre-stack-light.svg"></picture></h3>
 
-**Des applications de gestion.** Stocks, séminaires, formations : des outils pensés pour les personnes qui les utilisent chaque jour, en Java, C# / .NET ou Laravel.
-
-**Des produits avec de l'IA.** Agents, recherche de sources et traitement de demandes en langage naturel, avec Python, FastAPI et LangGraph.
-
-**Des données lisibles.** Bases relationnelles bien modélisées et tableaux de bord Power BI, avec le regard d'un économiste.
+<p align="center">
+<picture>
+<source media="(max-width: 900px)" srcset="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/stack-mobile.svg">
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/stack-dark.svg">
+<img alt="Technologies par couche. IA : agents LangGraph, Gemini, fine-tuning de Whisper, RAG. Interface : React, Next.js, TypeScript, JavaScript, Tailwind CSS, Avalonia UI. Services : Java et Jakarta EE, Tomcat, C# et .NET 9, Python et FastAPI, PHP et Laravel, Node.js et Express. Données : PostgreSQL, MySQL, SQL Server, Oracle, MongoDB, Power BI. DevOps : Docker, Nginx, Linux, Git, Jira, tests xUnit et PHPUnit." src="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/stack-light.svg">
+</picture>
+</p>
 
 <br>
 
-## Travaux choisis
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/titre-travaux-dark.svg"><img alt="Travaux choisis" src="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/titre-travaux-light.svg"></picture></h3>
 
 <table>
 <tr>
@@ -53,35 +64,34 @@ Le code de ces projets est privé. Je les présente volontiers [par email](mailt
 
 <br>
 
-## Sur le terrain
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/titre-parcours-dark.svg"><img alt="Mon parcours" src="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/titre-parcours-light.svg"></picture></h3>
 
-**Hôpital Régional Al Ghassani, Fès** · stage, août 2026<br>
-Application desktop de gestion des stocks, en C# / .NET 9, Avalonia UI, Entity Framework Core et MySQL.
-
-**Faculté de Chariaa, Fès** · stage, juillet 2026<br>
-Application web de gestion des séminaires, en PHP 8.2 / Laravel 12, MySQL, Tailwind CSS et Alpine.js.
-
-<br>
-
-## Boîte à outils
+<p align="center">
+<picture>
+<source media="(max-width: 900px)" srcset="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/parcours-mobile.svg">
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/parcours-dark.svg">
+<img alt="Parcours. 2018 à 2022 : licence en sciences économiques, FSJES, Fès. 2022 à 2023 : formation Back Office Bancaire, OFPPT, Fès. 2023 à 2026 : licence en ingénierie logicielle, mention Très bien, ESISA, Fès. Été 2026 : deux stages en développement, Hôpital Al Ghassani et Faculté de Chariaa. Depuis 2026 : Master 1 IS2IA, ESISA, Fès." src="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/parcours-light.svg">
+</picture>
+</p>
 
 <table>
-<tr><td><b>Au quotidien</b></td><td>Java / Jakarta EE, C# / .NET, Python, PHP, TypeScript, JavaScript</td></tr>
-<tr><td><b>Interfaces</b></td><td>React, Next.js, Tailwind CSS, Avalonia UI</td></tr>
-<tr><td><b>Services</b></td><td>FastAPI, Laravel, Node.js, Express</td></tr>
-<tr><td><b>Données</b></td><td>PostgreSQL, MySQL, SQL Server, Oracle, MongoDB, Power BI</td></tr>
-<tr><td><b>IA</b></td><td>LangGraph, RAG, fine-tuning de Whisper</td></tr>
-<tr><td><b>Livraison</b></td><td>Docker, Nginx, Linux, Git, xUnit, PHPUnit, Jira</td></tr>
+<tr>
+<td width="50%" valign="top">
+<h3>Stage, août 2026</h3>
+<p>Application desktop de gestion des stocks, à l'Hôpital Régional Al Ghassani de Fès.</p>
+<p><sub>C# / .NET 9, Avalonia UI, Entity Framework Core, MySQL</sub></p>
+</td>
+<td width="50%" valign="top">
+<h3>Stage, juillet 2026</h3>
+<p>Application web de gestion des séminaires, à la Faculté de Chariaa de Fès.</p>
+<p><sub>PHP 8.2 / Laravel 12, MySQL, Tailwind CSS, Alpine.js</sub></p>
+</td>
+</tr>
 </table>
 
 <details>
-<summary><b>Formation, langues et premiers projets</b></summary>
+<summary><b>Langues et premiers projets web</b></summary>
 <br>
-
-**Formation**
-- Master 1 IS2IA, Ingénierie des Systèmes d'Information appliquée à l'IA, ESISA, depuis 2026
-- Licence en ingénierie logicielle, mention Très bien, ESISA, 2023 à 2026
-- Licence en sciences économiques, FSJES Fès, 2018 à 2022
 
 **Langues** : arabe (langue maternelle), français (DELF B2, 2026), anglais (préparation du TOEIC)
 
@@ -91,4 +101,9 @@ Application web de gestion des séminaires, en PHP 8.2 / Laravel 12, MySQL, Tail
 
 <br>
 
-**Un projet, un stage ou une idée à discuter ?** [Écrivez-moi](mailto:hamzarhezloune@gmail.com) ou retrouvez-moi sur [LinkedIn](https://www.linkedin.com/in/hamza-rhezloune).
+<p align="center">
+<a href="mailto:hamzarhezloune@gmail.com"><picture>
+<source media="(max-width: 900px)" srcset="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/contact-mobile.svg">
+<img alt="Un projet, un stage ou une idée à discuter ? Écrivez-moi, parlons-en." src="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/contact.svg">
+</picture></a>
+</p>
