@@ -1,8 +1,8 @@
 # Salut, je suis Hamza Rhezloune 👋
 
-### Étudiant en Master 1 IS2IA · Ingénierie logicielle & IA
+### Développeur logiciel & IA · Étudiant en Master 1 IS2IA
 
-Je conçois des applications web et desktop, de la base de données à l'interface, et j'y intègre de l'IA quand elle est utile. Je travaille surtout avec **C# / .NET**, **Python / FastAPI**, **PHP / Laravel** et **React**.
+Je conçois des applications web et desktop complètes, de la base de données à l'interface, et j'y intègre l'intelligence artificielle là où elle apporte une vraie valeur. Je travaille principalement avec **C# / .NET**, **Python / FastAPI**, **PHP / Laravel** et **React**.
 
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hamzarhezloune@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/hamza-rhezloune)
@@ -12,10 +12,13 @@ Je conçois des applications web et desktop, de la base de données à l'interfa
 
 ## 🧭 À propos de moi
 
-- 🎓 En **Master 1 IS2IA** (Ingénierie des Systèmes d'Information appliquée à l'IA) à l'**ESISA, Fès**, après une licence en ingénierie logicielle, mention Très bien
-- 📊 Un double parcours : j'ai aussi une **licence en sciences économiques**, utile pour les projets de gestion, de comptabilité et de données
-- 🏥 Deux stages de développement en 2026, dans un hôpital régional et dans une faculté
-- 📍 Fès, Maroc
+Étudiant en **Master 1 IS2IA** (Ingénierie des Systèmes d'Information appliquée à l'IA) à l'**ESISA de Fès**, je suis titulaire d'une licence en ingénierie logicielle, mention Très bien, et d'une licence en sciences économiques. Ce double parcours m'aide à comprendre les besoins métier autant que les contraintes techniques, notamment en gestion, en comptabilité et en analyse de données.
+
+En 2026, j'ai réalisé deux stages de développement : une application de gestion des stocks pour un hôpital régional et une plateforme de gestion des séminaires pour une faculté. Je participe aussi à des projets d'équipe en IA, où je travaille sur la collecte de sources scientifiques, la protection des données et l'interface utilisateur.
+
+J'attache de l'importance à une architecture claire, à un code testé et au travail en équipe.
+
+📍 Fès, Maroc
 
 ---
 
