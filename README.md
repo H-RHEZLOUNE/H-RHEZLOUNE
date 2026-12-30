@@ -16,7 +16,7 @@ J'ai une licence en ingénierie logicielle, mention Très bien, et une licence e
 
 <br>
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/titre-stack-dark.svg"><img alt="Ma stack technique" src="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/titre-stack-light.svg"></picture></h3>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/titre-stack-dark.svg"><img alt="Ma stack technique" src="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/titre-stack-light.svg"></picture></p>
 
 <p align="center">
 <picture>
@@ -28,43 +28,21 @@ J'ai une licence en ingénierie logicielle, mention Très bien, et une licence e
 
 <br>
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/titre-travaux-dark.svg"><img alt="Travaux choisis" src="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/titre-travaux-light.svg"></picture></h3>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/titre-projets-dark.svg"><img alt="Mes projets" src="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/titre-projets-light.svg"></picture></p>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3>Attesta</h3>
-<p>Assistant de bureau local qui prépare des dossiers CIR/CII où chaque affirmation externe est citée et vérifiée. ESISA × Leyton CognitX.</p>
-<p><b>Mon rôle :</b> connecteur de sources scientifiques OpenAlex, anonymisation des requêtes, écran « Sources ».</p>
-<p><sub>Electron, React, TypeScript, FastAPI, Ollama<br>En cours, en équipe</sub></p>
-</td>
-<td width="50%" valign="top">
-<h3>BLANI</h3>
-<p>Planificateur de voyage : une phrase, écrite ou dite à voix haute, devient un séjour avec vols, hôtels, restaurants et activités.</p>
-<p><b>Mon rôle :</b> page d'accueil et module restaurants, du backend à l'interface.</p>
-<p><sub>React, FastAPI, PostgreSQL, MongoDB, Gemini<br>Projet de fin d'année, en équipe</sub></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>Centre de formations</h3>
-<p>Application web qui gère le catalogue, les sessions et les demandes d'inscription, avec un espace pour chaque rôle.</p>
-<p><b>Mon rôle :</b> base de données, intégration continue, sécurité des rôles et de la connexion.</p>
-<p><sub>.NET 9, Razor Pages, MySQL, xUnit<br>En cours, en équipe</sub></p>
-</td>
-<td width="50%" valign="top">
-<h3>Chiffra</h3>
-<p>Agent IA d'audit comptable, réalisé pendant le Hackathon Agentic AI de septembre 2026.</p>
-<p><sub>Node.js, TypeScript, React, PostgreSQL, Redis, Docker<br>Hackathon</sub></p>
-</td>
-</tr>
-</table>
+<p align="center">
+<picture>
+<source media="(max-width: 900px)" srcset="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/projets-mobile.svg">
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/projets-dark.svg">
+<img alt="Mes projets. Attesta (En cours, en équipe) : Assistant de bureau local qui prépare des dossiers CIR/CII où chaque affirmation externe est citée et vérifiée. ESISA × Leyton CognitX. Mon rôle : connecteur de sources scientifiques OpenAlex, anonymisation des requêtes, écran « Sources ». Technologies : Electron, React, TypeScript, FastAPI, Ollama. BLANI (Projet de fin d&apos;année, en équipe) : Planificateur de voyage : une phrase, écrite ou dite à voix haute, devient un séjour avec vols, hôtels, restaurants et activités. Mon rôle : page d&apos;accueil et module restaurants, du backend à l&apos;interface. Technologies : React, FastAPI, PostgreSQL, MongoDB, Gemini. Centre de formations (En cours, en équipe) : Application web qui gère le catalogue, les sessions et les demandes d&apos;inscription, avec un espace pour chaque rôle. Mon rôle : base de données, intégration continue, sécurité des rôles et de la connexion. Technologies : .NET 9, Razor Pages, MySQL, xUnit. Chiffra (Hackathon) : Agent IA d&apos;audit comptable. Contexte : réalisé pendant le Hackathon Agentic AI de septembre 2026. Technologies : Node.js, TypeScript, React, PostgreSQL, Redis, Docker." src="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/projets-light.svg">
+</picture>
+</p>
 
 Le code de ces projets est privé. Je les présente volontiers [par email](mailto:hamzarhezloune@gmail.com).
 
 <br>
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/titre-parcours-dark.svg"><img alt="Mon parcours" src="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/titre-parcours-light.svg"></picture></h3>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/titre-parcours-dark.svg"><img alt="Mon parcours" src="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/titre-parcours-light.svg"></picture></p>
 
 <p align="center">
 <picture>
@@ -74,20 +52,17 @@ Le code de ces projets est privé. Je les présente volontiers [par email](mailt
 </picture>
 </p>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3>Stage, août 2026</h3>
-<p>Application desktop de gestion des stocks, à l'Hôpital Régional Al Ghassani de Fès.</p>
-<p><sub>C# / .NET 9, Avalonia UI, Entity Framework Core, MySQL</sub></p>
-</td>
-<td width="50%" valign="top">
-<h3>Stage, juillet 2026</h3>
-<p>Application web de gestion des séminaires, à la Faculté de Chariaa de Fès.</p>
-<p><sub>PHP 8.2 / Laravel 12, MySQL, Tailwind CSS, Alpine.js</sub></p>
-</td>
-</tr>
-</table>
+<br>
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/titre-stages-dark.svg"><img alt="Mes stages" src="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/titre-stages-light.svg"></picture></p>
+
+<p align="center">
+<picture>
+<source media="(max-width: 900px)" srcset="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/stages-mobile.svg">
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/stages-dark.svg">
+<img alt="Mes stages. Août 2026 : application desktop de gestion des stocks, Hôpital Régional Al Ghassani, Fès, avec C# / .NET 9, Avalonia UI, Entity Framework Core et MySQL. Juillet 2026 : application web de gestion des séminaires, Faculté de Chariaa, Fès, avec PHP 8.2 / Laravel 12, MySQL, Tailwind CSS et Alpine.js." src="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/stages-light.svg">
+</picture>
+</p>
 
 <details>
 <summary><b>Langues et premiers projets web</b></summary>
