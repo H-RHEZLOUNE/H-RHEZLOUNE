@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
-<source media="(max-width: 900px)" srcset="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/hero-mobile.svg">
-<img alt="Hamza Rhezloune, développeur logiciel et IA. Des applications web et desktop complètes, de la base de données à l'interface." src="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/hero.svg">
+<source media="(max-width: 900px)" srcset="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/banniere-mobile.svg">
+<img alt="Rhezloune Hamza, développeur logiciel et IA. Des applications web et desktop complètes, de la base de données à l'interface." src="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/banniere.svg">
 </picture>
 </p>
 
