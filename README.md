@@ -7,7 +7,7 @@
 
 <p>
 <a href="https://www.linkedin.com/in/hamza-rhezloune"><img alt="LinkedIn" src="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/bouton-linkedin.svg"></a>&nbsp;
-<a href="mailto:hamzarhezloune@gmail.com"><img alt="Email : hamzarhezloune@gmail.com" src="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/bouton-email.svg"></a>
+<a href="mailto:hamzaRhezloune@gmail.com"><img alt="Email : hamzaRhezloune@gmail.com" src="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/bouton-mail.svg"></a>
 </p>
 
 Étudiant en **Master 1 IS2IA** à l'**ESISA de Fès**, je conçois des applications web et desktop complètes et j'y intègre l'intelligence artificielle là où elle apporte une vraie valeur. Je travaille principalement avec **Java / Jakarta EE**, **C# / .NET**, **Python / FastAPI**, **PHP / Laravel** et **React**.
@@ -38,7 +38,7 @@ J'ai une licence en ingénierie logicielle, mention Très bien, et une licence e
 </picture>
 </p>
 
-Le code de ces projets est privé. Je les présente volontiers [par email](mailto:hamzarhezloune@gmail.com).
+Le code de ces projets est privé. Je les présente volontiers [par email](mailto:hamzaRhezloune@gmail.com).
 
 <br>
 
@@ -99,7 +99,7 @@ Le code de ces projets est privé. Je les présente volontiers [par email](mailt
 <br>
 
 <p align="center">
-<a href="mailto:hamzarhezloune@gmail.com"><picture>
+<a href="mailto:hamzaRhezloune@gmail.com"><picture>
 <source media="(max-width: 900px)" srcset="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/contact-mobile.svg">
 <img alt="Un projet, un stage ou une idée à discuter ? Écrivez-moi, parlons-en." src="https://raw.githubusercontent.com/H-RHEZLOUNE/H-RHEZLOUNE/main/assets/contact.svg">
 </picture></a>
